@@ -1,3 +1,2 @@
 
-![bulletin site prototypes](https://github.com/user-attachments/assets/267d64f1-f2fd-4833-ada1-a5a9e5fbf3b5)
-[bulletin site prototypes.pdf](https://github.com/user-attachments/files/18482232/bulletin.site.prototypes.pdf)
+![bulletin site prototypes (1)](https://github.com/user-attachments/assets/7448c9a1-938f-457e-9edb-bc5adc8b6303)
